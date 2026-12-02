@@ -1,0 +1,15 @@
+id: DAC-011
+title: Credential dump from /etc/shadow
+description: Detects credential dump from /etc/shadow.
+status: stable
+severity: high
+logsource: process
+program: cat
+mitre_attack: T1003.008
+detection:
+  pattern: '(cat|less|cp) /etc/shadow'
+  mode: single
+  count: 1
+  window_seconds: 0
+falsepositives:
+  - Authorized security testing or admin activity

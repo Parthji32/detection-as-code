@@ -1,0 +1,15 @@
+id: DAC-008
+title: Web 404 flood (content discovery)
+description: Detects web 404 flood (content discovery).
+status: stable
+severity: medium
+logsource: web
+program: nginx
+mitre_attack: T1595.003
+detection:
+  pattern: ' 404 '
+  mode: threshold
+  count: 20
+  window_seconds: 60
+falsepositives:
+  - Authorized security testing or admin activity

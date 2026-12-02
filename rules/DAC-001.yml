@@ -1,0 +1,15 @@
+id: DAC-001
+title: SSH brute force
+description: Detects ssh brute force.
+status: stable
+severity: high
+logsource: auth
+program: sshd
+mitre_attack: T1110
+detection:
+  pattern: 'Failed password for .* from \d+\.\d+\.\d+\.\d+'
+  mode: threshold
+  count: 5
+  window_seconds: 60
+falsepositives:
+  - Authorized security testing or admin activity

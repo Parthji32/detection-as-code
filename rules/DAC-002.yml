@@ -1,0 +1,15 @@
+id: DAC-002
+title: Sudo to root shell
+description: Detects sudo to root shell.
+status: stable
+severity: medium
+logsource: auth
+program: sudo
+mitre_attack: T1548.003
+detection:
+  pattern: 'COMMAND=/bin/(ba)?sh'
+  mode: single
+  count: 1
+  window_seconds: 0
+falsepositives:
+  - Authorized security testing or admin activity

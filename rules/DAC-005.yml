@@ -1,0 +1,15 @@
+id: DAC-005
+title: Path traversal attempt
+description: Detects path traversal attempt.
+status: stable
+severity: high
+logsource: web
+program: nginx
+mitre_attack: T1083
+detection:
+  pattern: '(\.\./|%2e%2e%2f)'
+  mode: single
+  count: 1
+  window_seconds: 0
+falsepositives:
+  - Authorized security testing or admin activity

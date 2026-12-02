@@ -1,0 +1,15 @@
+id: DAC-004
+title: SQL injection in web request
+description: Detects sql injection in web request.
+status: stable
+severity: high
+logsource: web
+program: nginx
+mitre_attack: T1190
+detection:
+  pattern: '(?i)(union\s+select|or\s+1=1|or\s+.1.\s*=\s*.1)'
+  mode: single
+  count: 1
+  window_seconds: 0
+falsepositives:
+  - Authorized security testing or admin activity

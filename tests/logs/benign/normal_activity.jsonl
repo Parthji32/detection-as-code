@@ -1,0 +1,110 @@
+{"ts": 0, "source": "auth", "line": "Accepted publickey for alice from 10.0.0.2 port 51122"}
+{"ts": 1, "source": "auth", "line": "sudo: alice : COMMAND=/usr/bin/apt update"}
+{"ts": 2, "source": "auth", "line": "session opened for user bob by (uid=0)"}
+{"ts": 3, "source": "web", "line": "GET /index.html HTTP/1.1 200 5120"}
+{"ts": 4, "source": "web", "line": "GET /static/app.css HTTP/1.1 200 900"}
+{"ts": 5, "source": "web", "line": "POST /login HTTP/1.1 302 0"}
+{"ts": 6, "source": "web", "line": "GET /products?page=2 HTTP/1.1 200 8000"}
+{"ts": 7, "source": "process", "line": "ls -la /home/alice"}
+{"ts": 8, "source": "process", "line": "python3 backup.py --daily"}
+{"ts": 9, "source": "process", "line": "git pull origin main"}
+{"ts": 10, "source": "process", "line": "tar czf backup.tgz /var/www"}
+{"ts": 11, "source": "auth", "line": "Accepted publickey for alice from 10.0.0.2 port 51122"}
+{"ts": 12, "source": "auth", "line": "sudo: alice : COMMAND=/usr/bin/apt update"}
+{"ts": 13, "source": "auth", "line": "session opened for user bob by (uid=0)"}
+{"ts": 14, "source": "web", "line": "GET /index.html HTTP/1.1 200 5120"}
+{"ts": 15, "source": "web", "line": "GET /static/app.css HTTP/1.1 200 900"}
+{"ts": 16, "source": "web", "line": "POST /login HTTP/1.1 302 0"}
+{"ts": 17, "source": "web", "line": "GET /products?page=2 HTTP/1.1 200 8000"}
+{"ts": 18, "source": "process", "line": "ls -la /home/alice"}
+{"ts": 19, "source": "process", "line": "python3 backup.py --daily"}
+{"ts": 20, "source": "process", "line": "git pull origin main"}
+{"ts": 21, "source": "process", "line": "tar czf backup.tgz /var/www"}
+{"ts": 22, "source": "auth", "line": "Accepted publickey for alice from 10.0.0.2 port 51122"}
+{"ts": 23, "source": "auth", "line": "sudo: alice : COMMAND=/usr/bin/apt update"}
+{"ts": 24, "source": "auth", "line": "session opened for user bob by (uid=0)"}
+{"ts": 25, "source": "web", "line": "GET /index.html HTTP/1.1 200 5120"}
+{"ts": 26, "source": "web", "line": "GET /static/app.css HTTP/1.1 200 900"}
+{"ts": 27, "source": "web", "line": "POST /login HTTP/1.1 302 0"}
+{"ts": 28, "source": "web", "line": "GET /products?page=2 HTTP/1.1 200 8000"}
+{"ts": 29, "source": "process", "line": "ls -la /home/alice"}
+{"ts": 30, "source": "process", "line": "python3 backup.py --daily"}
+{"ts": 31, "source": "process", "line": "git pull origin main"}
+{"ts": 32, "source": "process", "line": "tar czf backup.tgz /var/www"}
+{"ts": 33, "source": "auth", "line": "Accepted publickey for alice from 10.0.0.2 port 51122"}
+{"ts": 34, "source": "auth", "line": "sudo: alice : COMMAND=/usr/bin/apt update"}
+{"ts": 35, "source": "auth", "line": "session opened for user bob by (uid=0)"}
+{"ts": 36, "source": "web", "line": "GET /index.html HTTP/1.1 200 5120"}
+{"ts": 37, "source": "web", "line": "GET /static/app.css HTTP/1.1 200 900"}
+{"ts": 38, "source": "web", "line": "POST /login HTTP/1.1 302 0"}
+{"ts": 39, "source": "web", "line": "GET /products?page=2 HTTP/1.1 200 8000"}
+{"ts": 40, "source": "process", "line": "ls -la /home/alice"}
+{"ts": 41, "source": "process", "line": "python3 backup.py --daily"}
+{"ts": 42, "source": "process", "line": "git pull origin main"}
+{"ts": 43, "source": "process", "line": "tar czf backup.tgz /var/www"}
+{"ts": 44, "source": "auth", "line": "Accepted publickey for alice from 10.0.0.2 port 51122"}
+{"ts": 45, "source": "auth", "line": "sudo: alice : COMMAND=/usr/bin/apt update"}
+{"ts": 46, "source": "auth", "line": "session opened for user bob by (uid=0)"}
+{"ts": 47, "source": "web", "line": "GET /index.html HTTP/1.1 200 5120"}
+{"ts": 48, "source": "web", "line": "GET /static/app.css HTTP/1.1 200 900"}
+{"ts": 49, "source": "web", "line": "POST /login HTTP/1.1 302 0"}
+{"ts": 50, "source": "web", "line": "GET /products?page=2 HTTP/1.1 200 8000"}
+{"ts": 51, "source": "process", "line": "ls -la /home/alice"}
+{"ts": 52, "source": "process", "line": "python3 backup.py --daily"}
+{"ts": 53, "source": "process", "line": "git pull origin main"}
+{"ts": 54, "source": "process", "line": "tar czf backup.tgz /var/www"}
+{"ts": 55, "source": "auth", "line": "Accepted publickey for alice from 10.0.0.2 port 51122"}
+{"ts": 56, "source": "auth", "line": "sudo: alice : COMMAND=/usr/bin/apt update"}
+{"ts": 57, "source": "auth", "line": "session opened for user bob by (uid=0)"}
+{"ts": 58, "source": "web", "line": "GET /index.html HTTP/1.1 200 5120"}
+{"ts": 59, "source": "web", "line": "GET /static/app.css HTTP/1.1 200 900"}
+{"ts": 60, "source": "web", "line": "POST /login HTTP/1.1 302 0"}
+{"ts": 61, "source": "web", "line": "GET /products?page=2 HTTP/1.1 200 8000"}
+{"ts": 62, "source": "process", "line": "ls -la /home/alice"}
+{"ts": 63, "source": "process", "line": "python3 backup.py --daily"}
+{"ts": 64, "source": "process", "line": "git pull origin main"}
+{"ts": 65, "source": "process", "line": "tar czf backup.tgz /var/www"}
+{"ts": 66, "source": "auth", "line": "Accepted publickey for alice from 10.0.0.2 port 51122"}
+{"ts": 67, "source": "auth", "line": "sudo: alice : COMMAND=/usr/bin/apt update"}
+{"ts": 68, "source": "auth", "line": "session opened for user bob by (uid=0)"}
+{"ts": 69, "source": "web", "line": "GET /index.html HTTP/1.1 200 5120"}
+{"ts": 70, "source": "web", "line": "GET /static/app.css HTTP/1.1 200 900"}
+{"ts": 71, "source": "web", "line": "POST /login HTTP/1.1 302 0"}
+{"ts": 72, "source": "web", "line": "GET /products?page=2 HTTP/1.1 200 8000"}
+{"ts": 73, "source": "process", "line": "ls -la /home/alice"}
+{"ts": 74, "source": "process", "line": "python3 backup.py --daily"}
+{"ts": 75, "source": "process", "line": "git pull origin main"}
+{"ts": 76, "source": "process", "line": "tar czf backup.tgz /var/www"}
+{"ts": 77, "source": "auth", "line": "Accepted publickey for alice from 10.0.0.2 port 51122"}
+{"ts": 78, "source": "auth", "line": "sudo: alice : COMMAND=/usr/bin/apt update"}
+{"ts": 79, "source": "auth", "line": "session opened for user bob by (uid=0)"}
+{"ts": 80, "source": "web", "line": "GET /index.html HTTP/1.1 200 5120"}
+{"ts": 81, "source": "web", "line": "GET /static/app.css HTTP/1.1 200 900"}
+{"ts": 82, "source": "web", "line": "POST /login HTTP/1.1 302 0"}
+{"ts": 83, "source": "web", "line": "GET /products?page=2 HTTP/1.1 200 8000"}
+{"ts": 84, "source": "process", "line": "ls -la /home/alice"}
+{"ts": 85, "source": "process", "line": "python3 backup.py --daily"}
+{"ts": 86, "source": "process", "line": "git pull origin main"}
+{"ts": 87, "source": "process", "line": "tar czf backup.tgz /var/www"}
+{"ts": 88, "source": "auth", "line": "Accepted publickey for alice from 10.0.0.2 port 51122"}
+{"ts": 89, "source": "auth", "line": "sudo: alice : COMMAND=/usr/bin/apt update"}
+{"ts": 90, "source": "auth", "line": "session opened for user bob by (uid=0)"}
+{"ts": 91, "source": "web", "line": "GET /index.html HTTP/1.1 200 5120"}
+{"ts": 92, "source": "web", "line": "GET /static/app.css HTTP/1.1 200 900"}
+{"ts": 93, "source": "web", "line": "POST /login HTTP/1.1 302 0"}
+{"ts": 94, "source": "web", "line": "GET /products?page=2 HTTP/1.1 200 8000"}
+{"ts": 95, "source": "process", "line": "ls -la /home/alice"}
+{"ts": 96, "source": "process", "line": "python3 backup.py --daily"}
+{"ts": 97, "source": "process", "line": "git pull origin main"}
+{"ts": 98, "source": "process", "line": "tar czf backup.tgz /var/www"}
+{"ts": 99, "source": "auth", "line": "Accepted publickey for alice from 10.0.0.2 port 51122"}
+{"ts": 100, "source": "auth", "line": "sudo: alice : COMMAND=/usr/bin/apt update"}
+{"ts": 101, "source": "auth", "line": "session opened for user bob by (uid=0)"}
+{"ts": 102, "source": "web", "line": "GET /index.html HTTP/1.1 200 5120"}
+{"ts": 103, "source": "web", "line": "GET /static/app.css HTTP/1.1 200 900"}
+{"ts": 104, "source": "web", "line": "POST /login HTTP/1.1 302 0"}
+{"ts": 105, "source": "web", "line": "GET /products?page=2 HTTP/1.1 200 8000"}
+{"ts": 106, "source": "process", "line": "ls -la /home/alice"}
+{"ts": 107, "source": "process", "line": "python3 backup.py --daily"}
+{"ts": 108, "source": "process", "line": "git pull origin main"}
+{"ts": 109, "source": "process", "line": "tar czf backup.tgz /var/www"}

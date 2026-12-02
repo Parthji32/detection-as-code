@@ -1,0 +1,15 @@
+id: DAC-003
+title: New user account created
+description: Detects new user account created.
+status: stable
+severity: medium
+logsource: auth
+program: useradd
+mitre_attack: T1136.001
+detection:
+  pattern: 'new user: name='
+  mode: single
+  count: 1
+  window_seconds: 0
+falsepositives:
+  - Authorized security testing or admin activity

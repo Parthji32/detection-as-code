@@ -1,0 +1,15 @@
+id: DAC-009
+title: Reverse shell command
+description: Detects reverse shell command.
+status: stable
+severity: critical
+logsource: process
+program: bash
+mitre_attack: T1059.004
+detection:
+  pattern: '(bash -i >& /dev/tcp/|nc -e /bin/(ba)?sh|mkfifo /tmp/)'
+  mode: single
+  count: 1
+  window_seconds: 0
+falsepositives:
+  - Authorized security testing or admin activity

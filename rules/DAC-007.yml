@@ -1,0 +1,15 @@
+id: DAC-007
+title: Suspicious scanner user-agent
+description: Detects suspicious scanner user-agent.
+status: stable
+severity: low
+logsource: web
+program: nginx
+mitre_attack: T1595
+detection:
+  pattern: '(?i)(sqlmap|nikto|nmap|gobuster|ffuf)'
+  mode: single
+  count: 1
+  window_seconds: 0
+falsepositives:
+  - Authorized security testing or admin activity

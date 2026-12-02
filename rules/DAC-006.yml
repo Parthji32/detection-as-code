@@ -1,0 +1,15 @@
+id: DAC-006
+title: Sensitive file probe (.env/.git)
+description: Detects sensitive file probe (.env/.git).
+status: stable
+severity: medium
+logsource: web
+program: nginx
+mitre_attack: T1552.001
+detection:
+  pattern: 'GET /(\.env|\.git/config|wp-config\.php)'
+  mode: single
+  count: 1
+  window_seconds: 0
+falsepositives:
+  - Authorized security testing or admin activity

@@ -1,0 +1,15 @@
+id: DAC-012
+title: Base64 decode piped to shell
+description: Detects base64 decode piped to shell.
+status: stable
+severity: high
+logsource: process
+program: bash
+mitre_attack: T1027
+detection:
+  pattern: 'base64 -d.*\|\s*(ba)?sh'
+  mode: single
+  count: 1
+  window_seconds: 0
+falsepositives:
+  - Authorized security testing or admin activity

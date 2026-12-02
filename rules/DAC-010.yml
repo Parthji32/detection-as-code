@@ -1,0 +1,15 @@
+id: DAC-010
+title: Cron persistence added
+description: Detects cron persistence added.
+status: stable
+severity: high
+logsource: process
+program: crontab
+mitre_attack: T1053.003
+detection:
+  pattern: '(crontab -e|/etc/cron\.d/)'
+  mode: single
+  count: 1
+  window_seconds: 0
+falsepositives:
+  - Authorized security testing or admin activity
